@@ -3,5 +3,7 @@ An interactive, two-page Power BI executive dashboard analyzing multi-year sales
 
 ![Nike_Sales_Dashboard](Screenshot%202026-12-01%20191408.png)
 
+![Nike_Returns](image.png)
+
 ### Data Source & Credits
 * **Dataset:** [Nike Sales on Kaggle](https://kaggle.com)
